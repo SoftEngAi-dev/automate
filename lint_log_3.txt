@@ -1,0 +1,174 @@
+
+> lint
+> turbo run lint
+
+ÔÇó turbo 2.7.2
+ÔÇó Packages in scope: @workflow-platform/core, @workflow-platform/database, @workflow-platform/shared, api, web, worker
+ÔÇó Running lint in 6 packages
+ÔÇó Remote caching disabled
+@workflow-platform/core:lint: cache miss, executing 632e78f75bb9a803
+@workflow-platform/database:lint: cache miss, executing 5e3840d08167fb9c
+api:lint: cache miss, executing ff6b9b8ca6c22fcc
+@workflow-platform/shared:lint: cache miss, executing 8baad7a3e6ca4d35
+worker:lint: cache miss, executing 9a7e74f925eb790a
+web:lint: cache miss, executing b76943f8650406df
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: > @workflow-platform/shared@0.0.1 lint
+@workflow-platform/shared:lint: > eslint "src/**/*.ts"
+@workflow-platform/shared:lint: 
+worker:lint: 
+worker:lint: > worker@0.0.1 lint
+worker:lint: > eslint "src/**/*.ts"
+worker:lint: 
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: > @workflow-platform/core@0.0.1 lint
+@workflow-platform/core:lint: > eslint "src/**/*.ts"
+@workflow-platform/core:lint: 
+web:lint: 
+web:lint: > web@0.0.1 lint
+web:lint: > eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0
+web:lint: 
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: > @workflow-platform/database@0.0.1 lint
+@workflow-platform/database:lint: > eslint "src/**/*.ts"
+@workflow-platform/database:lint: 
+api:lint: 
+api:lint: > api@0.0.1 lint
+api:lint: > eslint "{src,apps,libs,test}/**/*.ts"
+api:lint: 
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: C:\Users\Luca-\Documents\GitHub\automate\packages\core\src\index.ts
+@workflow-platform/core:lint:   1:21  error  Replace `'core';ÔÉì` with `"core";`  prettier/prettier
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: Ô£û 1 problem (1 error, 0 warnings)
+@workflow-platform/core:lint:   1 error and 0 warnings potentially fixable with the `--fix` option.
+@workflow-platform/core:lint: 
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: C:\Users\Luca-\Documents\GitHub\automate\packages\database\src\index.ts
+@workflow-platform/database:lint:   1:15  error  Replace `'@prisma/client';ÔÉìÔÅÄÔÉì` with `"@prisma/client";`  prettier/prettier
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: Ô£û 1 problem (1 error, 0 warnings)
+@workflow-platform/database:lint:   1 error and 0 warnings potentially fixable with the `--fix` option.
+@workflow-platform/database:lint: 
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: C:\Users\Luca-\Documents\GitHub\automate\packages\shared\src\index.ts
+@workflow-platform/shared:lint:    1:29  error    Delete `ÔÉì`                                             prettier/prettier
+@workflow-platform/shared:lint:    2:1   error    Replace `┬À┬À┬À┬Àid:┬Àstring;ÔÉì` with `┬À┬Àid:┬Àstring;`        prettier/prettier
+@workflow-platform/shared:lint:    3:3   error    Replace `┬À┬Àname:┬Àstring;ÔÉì` with `name:┬Àstring;`        prettier/prettier
+@workflow-platform/shared:lint:    4:3   error    Replace `┬À┬Àdefinition:┬Àany;ÔÉì` with `definition:┬Àany;`  prettier/prettier
+@workflow-platform/shared:lint:    4:17  warning  Unexpected any. Specify a different type               @typescript-eslint/no-explicit-any
+@workflow-platform/shared:lint:    5:2   error    Delete `ÔÉì`                                             prettier/prettier
+@workflow-platform/shared:lint:    6:1   error    Delete `ÔÉì`                                             prettier/prettier
+@workflow-platform/shared:lint:    7:25  error    Delete `ÔÉì`                                             prettier/prettier
+@workflow-platform/shared:lint:    8:3   error    Replace `┬À┬Àid:┬Àstring;ÔÉì` with `id:┬Àstring;`            prettier/prettier
+@workflow-platform/shared:lint:    9:3   error    Replace `┬À┬Àtype:┬Àstring;ÔÉì` with `type:┬Àstring;`        prettier/prettier
+@workflow-platform/shared:lint:   10:3   error    Replace `┬À┬Àdata:┬Àany;ÔÉì` with `data:┬Àany;`              prettier/prettier
+@workflow-platform/shared:lint:   10:11  warning  Unexpected any. Specify a different type               @typescript-eslint/no-explicit-any
+@workflow-platform/shared:lint:   11:2   error    Delete `ÔÉìÔÅÄÔÉì`                                           prettier/prettier
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: Ô£û 13 problems (11 errors, 2 warnings)
+@workflow-platform/shared:lint:   11 errors and 0 warnings potentially fixable with the `--fix` option.
+@workflow-platform/shared:lint: 
+worker:lint: 
+worker:lint: C:\Users\Luca-\Documents\GitHub\automate\apps\worker\src\main.ts
+worker:lint:   1:13  error  Replace `'Worker┬Àstarted');ÔÉì` with `"Worker┬Àstarted");`  prettier/prettier
+worker:lint: 
+worker:lint: Ô£û 1 problem (1 error, 0 warnings)
+worker:lint:   1 error and 0 warnings potentially fixable with the `--fix` option.
+worker:lint: 
+@workflow-platform/database:lint: npm error Lifecycle script `lint` failed with error:
+@workflow-platform/database:lint: npm error code 1
+api:lint: 
+api:lint: C:\Users\Luca-\Documents\GitHub\automate\apps\api\src\app.module.ts
+api:lint:    1:24  error  Replace `'@nestjs/common';ÔÉì` with `"@nestjs/common";`                                                                                          prettier/prettier
+api:lint:    2:30  error  Replace `'@nestjs/config';ÔÉì` with `"@nestjs/config";`                                                                                          prettier/prettier
+@workflow-platform/database:lint: npm error path C:\Users\Luca-\Documents\GitHub\automate\packages\database
+@workflow-platform/database:lint: npm error workspace @workflow-platform/database@0.0.1
+@workflow-platform/database:lint: npm error location C:\Users\Luca-\Documents\GitHub\automate\packages\database
+@workflow-platform/database:lint: npm error command failed
+api:lint:    3:28  error  Replace `'@nestjs/bullmq';ÔÉì` with `"@nestjs/bullmq";`                                                                                          prettier/prettier
+@workflow-platform/database:lint: npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint "src/**/*.ts"
+api:lint:    4:1   error  Delete `ÔÉì`                                                                                                                                     prettier/prettier
+api:lint:    5:10  error  Delete `ÔÉì`                                                                                                                                     prettier/prettier
+api:lint:    6:1   error  Replace `┬À┬À┬À┬Àimports:┬À[ÔÉì` with `┬À┬Àimports:┬À[`                                                                                                  prettier/prettier
+api:lint:    7:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬ÀConfigModule.forRoot({ÔÉì` with `┬À┬À┬À┬ÀConfigModule.forRoot({`                                                                    prettier/prettier
+api:lint:    8:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬ÀisGlobal:┬Àtrue,ÔÉì` with `┬À┬À┬À┬À┬À┬ÀisGlobal:┬Àtrue,`                                                                            prettier/prettier
+api:lint:    9:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬À}),ÔÉì` with `┬À┬À┬À┬À}),`                                                                                                          prettier/prettier
+api:lint:   10:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬ÀBullModule.forRoot({ÔÉì` with `┬À┬À┬À┬ÀBullModule.forRoot({`                                                                        prettier/prettier
+api:lint:   11:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬Àconnection:┬À{ÔÉì` with `┬À┬À┬À┬À┬À┬Àconnection:┬À{`                                                                                prettier/prettier
+api:lint:   12:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬Àhost:┬Àprocess.env.REDIS_HOST┬À||┬À'localhost',ÔÉì` with `┬À┬À┬À┬À┬À┬À┬À┬Àhost:┬Àprocess.env.REDIS_HOST┬À||┬À"localhost",`            prettier/prettier
+api:lint:   13:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬Àport:┬ÀparseInt(process.env.REDIS_PORT┬À||┬À'6379'),ÔÉì` with `┬À┬À┬À┬À┬À┬À┬À┬Àport:┬ÀparseInt(process.env.REDIS_PORT┬À||┬À"6379"),`  prettier/prettier
+api:lint:   14:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À┬À},ÔÉì` with `┬À┬À┬À┬À┬À┬À},`                                                                                                      prettier/prettier
+api:lint:   15:5   error  Replace `┬À┬À┬À┬À}),ÔÉì` with `}),`                                                                                                                  prettier/prettier
+api:lint:   16:3   error  Replace `┬À┬À],ÔÉì` with `],`                                                                                                                      prettier/prettier
+api:lint:   17:3   error  Delete `ÔÉì`                                                                                                                                     prettier/prettier
+api:lint:   18:25  error  Replace `┬À}ÔÉì` with `}`                                                                                                                         prettier/prettier
+api:lint: 
+api:lint: C:\Users\Luca-\Documents\GitHub\automate\apps\api\src\main.ts
+api:lint:   1:29  error  Replace `'@nestjs/core';ÔÉì` with `"@nestjs/core";`                                                                          prettier/prettier
+api:lint:   2:27  error  Replace `'./app.module';ÔÉì` with `"./app.module";`                                                                          prettier/prettier
+api:lint:   3:1   error  Delete `ÔÉì`                                                                                                                 prettier/prettier
+api:lint:   4:29  error  Delete `ÔÉì`                                                                                                                 prettier/prettier
+api:lint:   5:1   error  Replace `┬À┬À┬À┬Àconst┬Àapp┬À=┬Àawait┬ÀNestFactory.create(AppModule);ÔÉì` with `┬À┬Àconst┬Àapp┬À=┬Àawait┬ÀNestFactory.create(AppModule);`  prettier/prettier
+api:lint:   6:3   error  Replace `┬À┬Àawait┬Àapp.listen(3000);ÔÉì` with `await┬Àapp.listen(3000);`                                                        prettier/prettier
+api:lint:   7:2   error  Delete `ÔÉì`                                                                                                                 prettier/prettier
+api:lint:   8:13  error  Delete `ÔÉì`                                                                                                                 prettier/prettier
+api:lint: 
+api:lint: Ô£û 26 problems (26 errors, 0 warnings)
+api:lint:   26 errors and 0 warnings potentially fixable with the `--fix` option.
+api:lint: 
+@workflow-platform/core:lint: npm error Lifecycle script `lint` failed with error:
+@workflow-platform/core:lint: npm error code 1
+@workflow-platform/core:lint: npm error path C:\Users\Luca-\Documents\GitHub\automate\packages\core
+web:lint: 
+web:lint: C:\Users\Luca-\Documents\GitHub\automate\apps\web\src\main.tsx
+web:lint:   1:19  error  Replace `'react'ÔÉì` with `"react";`                                       prettier/prettier
+web:lint:   2:22  error  Replace `'react-dom/client'ÔÉì` with `"react-dom/client";`                 prettier/prettier
+web:lint:   3:1   error  Delete `ÔÉì`                                                               prettier/prettier
+web:lint:   4:45  error  Replace `'root')!).render(ÔÉì` with `"root")!).render(`                    prettier/prettier
+web:lint:   5:1   error  Replace `┬À┬À┬À┬À<React.StrictMode>ÔÉì` with `┬À┬À<React.StrictMode>`            prettier/prettier
+web:lint:   6:1   error  Replace `┬À┬À┬À┬À┬À┬À┬À┬À<h1>Thinking...</h1>ÔÉì` with `┬À┬À┬À┬À<h1>Thinking...</h1>`  prettier/prettier
+web:lint:   7:1   error  Replace `┬À┬À┬À┬À</React.StrictMode>,ÔÉì` with `┬À┬À</React.StrictMode>,`        prettier/prettier
+web:lint:   8:2   error  Replace `ÔÉì` with `;`                                                     prettier/prettier
+web:lint: 
+web:lint: C:\Users\Luca-\Documents\GitHub\automate\apps\web\vite.config.ts
+web:lint:   1:30  error  Replace `'vite'ÔÉì` with `"vite";`                                  prettier/prettier
+web:lint:   2:19  error  Replace `'@vitejs/plugin-react'ÔÉì` with `"@vitejs/plugin-react";`  prettier/prettier
+web:lint:   3:1   error  Delete `ÔÉì`                                                        prettier/prettier
+web:lint:   4:30  error  Delete `ÔÉì`                                                        prettier/prettier
+web:lint:   5:30  error  Delete `ÔÉì`                                                        prettier/prettier
+web:lint:   6:3   error  Replace `┬À┬Àplugins:┬À[react()],ÔÉì` with `plugins:┬À[react()],`       prettier/prettier
+web:lint:   7:3   error  Replace `ÔÉì` with `;`                                              prettier/prettier
+web:lint: 
+web:lint: Ô£û 15 problems (15 errors, 0 warnings)
+web:lint:   15 errors and 0 warnings potentially fixable with the `--fix` option.
+web:lint: 
+@workflow-platform/core:lint: npm error workspace @workflow-platform/core@0.0.1
+@workflow-platform/core:lint: npm error location C:\Users\Luca-\Documents\GitHub\automate\packages\core
+@workflow-platform/core:lint: npm error command failed
+@workflow-platform/core:lint: npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint "src/**/*.ts"
+worker:lint: npm error Lifecycle script `lint` failed with error:
+worker:lint: npm error code 1
+worker:lint: npm error path C:\Users\Luca-\Documents\GitHub\automate\apps\worker
+worker:lint: npm error workspace worker@0.0.1
+worker:lint: npm error location C:\Users\Luca-\Documents\GitHub\automate\apps\worker
+worker:lint: npm error command failed
+worker:lint: npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint "src/**/*.ts"
+@workflow-platform/database:lint: ERROR: command finished with error: command (C:\Users\Luca-\Documents\GitHub\automate\packages\database) C:\Program Files\nodejs\npm.cmd run lint exited (1)
+@workflow-platform/core:lint: ERROR: command finished with error: command (C:\Users\Luca-\Documents\GitHub\automate\packages\core) C:\Program Files\nodejs\npm.cmd run lint exited (1)
+@workflow-platform/shared:lint: npm error Lifecycle script `lint` failed with error:
+@workflow-platform/shared:lint: npm error code 1
+@workflow-platform/shared:lint: npm error path C:\Users\Luca-\Documents\GitHub\automate\packages\shared
+@workflow-platform/shared:lint: npm error workspace @workflow-platform/shared@0.0.1
+@workflow-platform/shared:lint: npm error location C:\Users\Luca-\Documents\GitHub\automate\packages\shared
+@workflow-platform/shared:lint: npm error command failed
+@workflow-platform/shared:lint: npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint "src/**/*.ts"
+@workflow-platform/database#lint: command (C:\Users\Luca-\Documents\GitHub\automate\packages\database) C:\Program Files\nodejs\npm.cmd run lint exited (1)
+@workflow-platform/core#lint: command (C:\Users\Luca-\Documents\GitHub\automate\packages\core) C:\Program Files\nodejs\npm.cmd run lint exited (1)
+
+ Tasks:    0 successful, 6 total
+Cached:    0 cached, 6 total
+  Time:    20.136s 
+Failed:    @workflow-platform/core#lint, @workflow-platform/database#lint
+
+ ERROR  run failed: command  exited (1)

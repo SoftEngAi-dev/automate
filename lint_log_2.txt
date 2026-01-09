@@ -1,0 +1,166 @@
+
+> lint
+> turbo run lint
+
+ÔÇó turbo 2.7.2
+ÔÇó Packages in scope: @workflow-platform/core, @workflow-platform/database, @workflow-platform/shared, api, web, worker
+ÔÇó Running lint in 6 packages
+ÔÇó Remote caching disabled
+@workflow-platform/core:lint: cache miss, executing aa8ca1335f075103
+@workflow-platform/shared:lint: cache miss, executing 54a274aa2a0929a9
+worker:lint: cache miss, executing 6f3728c69d84d102
+web:lint: cache miss, executing 293804ca8bf95249
+api:lint: cache miss, executing d8b837b2724abb0d
+@workflow-platform/database:lint: cache miss, executing d22419b335502f37
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: > @workflow-platform/shared@0.0.1 lint
+@workflow-platform/shared:lint: > eslint "src/**/*.ts"
+@workflow-platform/shared:lint: 
+worker:lint: 
+worker:lint: > worker@0.0.1 lint
+worker:lint: > eslint "src/**/*.ts"
+worker:lint: 
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: > @workflow-platform/database@0.0.1 lint
+@workflow-platform/database:lint: > eslint "src/**/*.ts"
+@workflow-platform/database:lint: 
+api:lint: 
+api:lint: > api@0.0.1 lint
+api:lint: > eslint "{src,apps,libs,test}/**/*.ts"
+api:lint: 
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: > @workflow-platform/core@0.0.1 lint
+@workflow-platform/core:lint: > eslint "src/**/*.ts"
+@workflow-platform/core:lint: 
+web:lint: 
+web:lint: > web@0.0.1 lint
+web:lint: > eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0
+web:lint: 
+worker:lint: 
+worker:lint: Oops! Something went wrong! :(
+worker:lint: 
+worker:lint: ESLint: 9.39.2
+worker:lint: 
+worker:lint: ESLint couldn't find an eslint.config.(js|mjs|cjs) file.
+worker:lint: 
+worker:lint: From ESLint v9.0.0, the default configuration file is now eslint.config.js.
+worker:lint: If you are using a .eslintrc.* file, please follow the migration guide
+worker:lint: to update your configuration file to the new format:
+worker:lint: 
+worker:lint: https://eslint.org/docs/latest/use/configure/migration-guide
+worker:lint: 
+worker:lint: If you still have problems after following the migration guide, please stop by
+worker:lint: https://eslint.org/chat/help to chat with the team.
+worker:lint: 
+api:lint: 
+api:lint: Oops! Something went wrong! :(
+api:lint: 
+api:lint: ESLint: 9.39.2
+api:lint: 
+api:lint: ESLint couldn't find an eslint.config.(js|mjs|cjs) file.
+api:lint: 
+api:lint: From ESLint v9.0.0, the default configuration file is now eslint.config.js.
+api:lint: If you are using a .eslintrc.* file, please follow the migration guide
+api:lint: to update your configuration file to the new format:
+api:lint: 
+api:lint: https://eslint.org/docs/latest/use/configure/migration-guide
+api:lint: 
+api:lint: If you still have problems after following the migration guide, please stop by
+api:lint: https://eslint.org/chat/help to chat with the team.
+api:lint: 
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: Oops! Something went wrong! :(
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: ESLint: 9.39.2
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: ESLint couldn't find an eslint.config.(js|mjs|cjs) file.
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: From ESLint v9.0.0, the default configuration file is now eslint.config.js.
+@workflow-platform/shared:lint: If you are using a .eslintrc.* file, please follow the migration guide
+@workflow-platform/shared:lint: to update your configuration file to the new format:
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: https://eslint.org/docs/latest/use/configure/migration-guide
+@workflow-platform/shared:lint: 
+@workflow-platform/shared:lint: If you still have problems after following the migration guide, please stop by
+@workflow-platform/shared:lint: https://eslint.org/chat/help to chat with the team.
+@workflow-platform/shared:lint: 
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: Oops! Something went wrong! :(
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: ESLint: 9.39.2
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: ESLint couldn't find an eslint.config.(js|mjs|cjs) file.
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: From ESLint v9.0.0, the default configuration file is now eslint.config.js.
+@workflow-platform/database:lint: If you are using a .eslintrc.* file, please follow the migration guide
+@workflow-platform/database:lint: to update your configuration file to the new format:
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: https://eslint.org/docs/latest/use/configure/migration-guide
+@workflow-platform/database:lint: 
+@workflow-platform/database:lint: If you still have problems after following the migration guide, please stop by
+@workflow-platform/database:lint: https://eslint.org/chat/help to chat with the team.
+@workflow-platform/database:lint: 
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: Oops! Something went wrong! :(
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: ESLint: 9.39.2
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: ESLint couldn't find an eslint.config.(js|mjs|cjs) file.
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: From ESLint v9.0.0, the default configuration file is now eslint.config.js.
+@workflow-platform/core:lint: If you are using a .eslintrc.* file, please follow the migration guide
+@workflow-platform/core:lint: to update your configuration file to the new format:
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: https://eslint.org/docs/latest/use/configure/migration-guide
+@workflow-platform/core:lint: 
+@workflow-platform/core:lint: If you still have problems after following the migration guide, please stop by
+@workflow-platform/core:lint: https://eslint.org/chat/help to chat with the team.
+@workflow-platform/core:lint: 
+web:lint: 
+web:lint: Oops! Something went wrong! :(
+web:lint: 
+web:lint: ESLint: 9.39.2
+web:lint: 
+web:lint: ESLint couldn't find an eslint.config.(js|mjs|cjs) file.
+web:lint: 
+web:lint: From ESLint v9.0.0, the default configuration file is now eslint.config.js.
+web:lint: If you are using a .eslintrc.* file, please follow the migration guide
+web:lint: to update your configuration file to the new format:
+web:lint: 
+web:lint: https://eslint.org/docs/latest/use/configure/migration-guide
+web:lint: 
+web:lint: If you still have problems after following the migration guide, please stop by
+web:lint: https://eslint.org/chat/help to chat with the team.
+web:lint: 
+worker:lint: npm error Lifecycle script `lint` failed with error:
+api:lint: npm error Lifecycle script `lint` failed with error:
+api:lint: npm error code 2
+worker:lint: npm error code 2
+api:lint: npm error path C:\Users\Luca-\Documents\GitHub\automate\apps\api
+worker:lint: npm error path C:\Users\Luca-\Documents\GitHub\automate\apps\worker
+worker:lint: npm error workspace worker@0.0.1
+api:lint: npm error workspace api@0.0.1
+worker:lint: npm error location C:\Users\Luca-\Documents\GitHub\automate\apps\worker
+api:lint: npm error location C:\Users\Luca-\Documents\GitHub\automate\apps\api
+worker:lint: npm error command failed
+api:lint: npm error command failed
+worker:lint: npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint "src/**/*.ts"
+api:lint: npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint "{src,apps,libs,test}/**/*.ts"
+worker:lint: ERROR: command finished with error: command (C:\Users\Luca-\Documents\GitHub\automate\apps\worker) C:\Program Files\nodejs\npm.cmd run lint exited (2)
+api:lint: ERROR: command finished with error: command (C:\Users\Luca-\Documents\GitHub\automate\apps\api) C:\Program Files\nodejs\npm.cmd run lint exited (2)
+@workflow-platform/shared:lint: npm error Lifecycle script `lint` failed with error:
+@workflow-platform/shared:lint: npm error code 2
+@workflow-platform/shared:lint: npm error path C:\Users\Luca-\Documents\GitHub\automate\packages\shared
+@workflow-platform/shared:lint: npm error workspace @workflow-platform/shared@0.0.1
+@workflow-platform/shared:lint: npm error location C:\Users\Luca-\Documents\GitHub\automate\packages\shared
+@workflow-platform/shared:lint: npm error command failed
+@workflow-platform/shared:lint: npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint "src/**/*.ts"
+worker#lint: command (C:\Users\Luca-\Documents\GitHub\automate\apps\worker) C:\Program Files\nodejs\npm.cmd run lint exited (2)
+api#lint: command (C:\Users\Luca-\Documents\GitHub\automate\apps\api) C:\Program Files\nodejs\npm.cmd run lint exited (2)
+
+ Tasks:    0 successful, 6 total
+Cached:    0 cached, 6 total
+  Time:    14.649s 
+Failed:    api#lint, worker#lint
+
+ ERROR  run failed: command  exited (2)
