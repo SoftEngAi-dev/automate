@@ -2,6 +2,8 @@ import { Module } from "@nestjs/common";
 import { ConfigModule } from "@nestjs/config";
 import { BullModule } from "@nestjs/bullmq";
 import { WorkflowsModule } from "./workflows/workflows.module";
+import { RunsModule } from "./runs/runs.module";
+import { WorkflowGateway } from "./websocket/workflow.gateway";
 
 @Module({
   imports: [
@@ -15,6 +17,8 @@ import { WorkflowsModule } from "./workflows/workflows.module";
       },
     }),
     WorkflowsModule,
+    RunsModule,
   ],
+  providers: [WorkflowGateway],
 })
-export class AppModule { }
+export class AppModule {}

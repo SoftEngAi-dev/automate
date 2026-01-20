@@ -1,15 +1,15 @@
-import { Module } from '@nestjs/common';
-import { BullModule } from '@nestjs/bullmq';
-import { WorkflowsController } from './workflows.controller';
-import { WorkflowsService } from './workflows.service';
+import { Module } from "@nestjs/common";
+import { BullModule } from "@nestjs/bullmq";
+import { WorkflowsController } from "./workflows.controller";
+import { WorkflowsService } from "./workflows.service";
 
 @Module({
-    imports: [
-        BullModule.registerQueue({
-            name: 'workflows',
-        }),
-    ],
-    controllers: [WorkflowsController],
-    providers: [WorkflowsService],
+  imports: [
+    BullModule.registerQueue({
+      name: "workflows",
+    }),
+  ],
+  controllers: [WorkflowsController],
+  providers: [WorkflowsService],
 })
-export class WorkflowsModule { }
+export class WorkflowsModule {}

@@ -490,6 +490,27 @@ body {
     box-shadow: 0 0 20px var(--node-color-light);
 }
 
+.node-card.status-running {
+    box-shadow: 0 0 0 2px #3b82f6;
+    border-color: #3b82f6;
+    animation: pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.node-card.status-completed {
+    box-shadow: 0 0 0 2px #10b981;
+    border-color: #10b981;
+}
+
+.node-card.status-failed {
+    box-shadow: 0 0 0 2px #ef4444;
+    border-color: #ef4444;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .7; }
+}
+
 .node-card-content {
     display: flex;
     align-items: center;
@@ -688,7 +709,7 @@ body {
 
 .form-group textarea {
     resize: vertical;
-    font-family: 'Fira Code', 'Consolas', monospace;
+    font-family: 'Arial-black', 'Fira Code', 'Consolas', monospace;
     font-size: 13px;
 }
 

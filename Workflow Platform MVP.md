@@ -6,18 +6,18 @@ Next-generation workflow platform with event-driven architecture, decoupled exec
 
 workflow-platform/
 ├── apps/
-│   ├── api/              # NestJS API Gateway + BFF
-│   ├── worker/           # Node Workers (ejecutores)
-│   └── web/              # React Frontend (Editor)
+│ ├── api/ # NestJS API Gateway + BFF
+│ ├── worker/ # Node Workers (ejecutores)
+│ └── web/ # React Frontend (Editor)
 ├── packages/
-│   ├── core/             # Lógica de negocio compartida
-│   ├── execution-engine/ # Motor de ejecución
-│   ├── node-registry/    # Sistema de plugins/nodos
-│   ├── database/         # Schemas, migraciones, repos
-│   └── shared/           # Tipos, utils compartidos
+│ ├── core/ # Lógica de negocio compartida
+│ ├── execution-engine/ # Motor de ejecución
+│ ├── node-registry/ # Sistema de plugins/nodos
+│ ├── database/ # Schemas, migraciones, repos
+│ └── shared/ # Tipos, utils compartidos
 └── infrastructure/
-    ├── docker/           # Dockerfiles
-    └── k8s/              # Manifests Kubernetes
+├── docker/ # Dockerfiles
+└── k8s/ # Manifests Kubernetes
 
 ## Getting Started
 
@@ -72,3 +72,4 @@ npm run format
 - Turborepo (Monorepo)
 - Docker
 - Kubernetes (planned)
+```

@@ -1,8 +1,8 @@
-import { NestFactory } from '@nestjs/core';
-import { WorkerModule } from './worker.module';
+import { NestFactory } from "@nestjs/core";
+import { WorkerModule } from "./worker.module";
 
 async function bootstrap() {
-    const app = await NestFactory.createApplicationContext(WorkerModule);
-    console.log('Worker is running...');
+  await NestFactory.createApplicationContext(WorkerModule);
+  console.log("Worker is running...");
 }
 bootstrap();

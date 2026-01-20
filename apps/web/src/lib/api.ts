@@ -1,47 +1,42 @@
-const API_URL = 'http://localhost:3000'; // Assuming default NestJS port
+import { api as axiosApi } from "./api-client";
+import {
+  CreateWorkflowRequest,
+  UpdateWorkflowRequest,
+} from "@workflow-platform/shared";
 
 export const api = {
-    getWorkflows: async () => {
-        const res = await fetch(`${API_URL}/workflows`);
-        return res.json();
-    },
+  getWorkflows: async () => {
+    const { data } = await axiosApi.get("/workflows");
+    return data;
+  },
 
-    getWorkflow: async (id: string) => {
-        const res = await fetch(`${API_URL}/workflows/${id}`);
-        return res.json();
-    },
+  getWorkflow: async (id: string) => {
+    const { data } = await axiosApi.get(`/workflows/${id}`);
+    return data;
+  },
 
-    createWorkflow: async (data: { name: string; definition: any }) => {
-        const res = await fetch(`${API_URL}/workflows`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(data),
-        });
-        return res.json();
-    },
+  createWorkflow: async (data: CreateWorkflowRequest) => {
+    const { data: response } = await axiosApi.post("/workflows", data);
+    return response;
+  },
 
-    updateWorkflow: async (id: string, data: { name?: string; definition?: any }) => {
-        const res = await fetch(`${API_URL}/workflows/${id}`, {
-            method: 'PATCH',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(data),
-        });
-        return res.json();
-    },
+  updateWorkflow: async (id: string, data: UpdateWorkflowRequest) => {
+    const { data: response } = await axiosApi.patch(`/workflows/${id}`, data);
+    return response;
+  },
 
-    deleteWorkflow: async (id: string) => {
-        const res = await fetch(`${API_URL}/workflows/${id}`, {
-            method: 'DELETE',
-        });
-        return res.json();
-    },
+  deleteWorkflow: async (id: string) => {
+    const { data } = await axiosApi.delete(`/workflows/${id}`);
+    return data;
+  },
 
-    triggerWorkflow: async (id: string, input: any = {}) => {
-        const res = await fetch(`${API_URL}/workflows/${id}/trigger`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(input),
-        });
-        return res.json();
-    },
+  triggerWorkflow: async (id: string, input: Record<string, unknown> = {}) => {
+    const { data } = await axiosApi.post(`/workflows/${id}/execute`, input);
+    return data;
+  },
+
+  getRuns: async (id: string) => {
+    const { data } = await axiosApi.get(`/workflows/${id}/runs`);
+    return data;
+  },
 };
