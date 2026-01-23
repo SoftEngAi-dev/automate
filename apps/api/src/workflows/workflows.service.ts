@@ -5,15 +5,15 @@ import {
 } from "@nestjs/common";
 import { InjectQueue } from "@nestjs/bullmq";
 import { Queue } from "bullmq";
-import { prisma } from "@workflow-platform/database";
+import { prisma, Workflow, WorkflowRun } from "@workflow-platform/database";
 import { CreateWorkflowDto, UpdateWorkflowDto } from "./dto/workflow.dto";
 import { WorkflowValidator } from "@workflow-platform/core";
 
 @Injectable()
 export class WorkflowsService {
-  constructor(@InjectQueue("workflows") private workflowsQueue: Queue) {}
+  constructor(@InjectQueue("workflows") private workflowsQueue: Queue) { }
 
-  async findAll() {
+  async findAll(): Promise<any[]> {
     return prisma.workflow.findMany({
       orderBy: { createdAt: "desc" },
       include: {
@@ -24,7 +24,7 @@ export class WorkflowsService {
     });
   }
 
-  async getRuns(workflowId: string) {
+  async getRuns(workflowId: string): Promise<WorkflowRun[]> {
     return prisma.workflowRun.findMany({
       where: { workflowId },
       orderBy: { createdAt: "desc" },
@@ -32,7 +32,7 @@ export class WorkflowsService {
     });
   }
 
-  async findOne(id: string) {
+  async findOne(id: string): Promise<Workflow & { runs: WorkflowRun[] }> {
     const workflow = await prisma.workflow.findUnique({
       where: { id },
       include: { runs: true },
@@ -40,10 +40,10 @@ export class WorkflowsService {
     if (!workflow) {
       throw new NotFoundException(`Workflow with ID ${id} not found`);
     }
-    return workflow;
+    return workflow as Workflow & { runs: WorkflowRun[] };
   }
 
-  async create(data: CreateWorkflowDto) {
+  async create(data: CreateWorkflowDto): Promise<Workflow> {
     const errors = WorkflowValidator.validate(data.definition);
     if (errors.length > 0) {
       throw new BadRequestException({
@@ -60,7 +60,7 @@ export class WorkflowsService {
     });
   }
 
-  async update(id: string, data: UpdateWorkflowDto) {
+  async update(id: string, data: UpdateWorkflowDto): Promise<Workflow> {
     if (data.definition) {
       const errors = WorkflowValidator.validate(data.definition);
       if (errors.length > 0) {
@@ -80,13 +80,16 @@ export class WorkflowsService {
     });
   }
 
-  async remove(id: string) {
+  async remove(id: string): Promise<Workflow> {
     return prisma.workflow.delete({
       where: { id },
     });
   }
 
-  async execute(workflowId: string, input?: any) {
+  async execute(
+    workflowId: string,
+    input?: any,
+  ): Promise<{ runId: string; status: string }> {
     // Verify workflow exists
     const workflow = await this.findOne(workflowId);
 
